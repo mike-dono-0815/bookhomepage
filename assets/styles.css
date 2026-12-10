@@ -168,6 +168,10 @@ a { color: inherit; }
 .btn-ghost:hover { background: var(--surface); border-color: #d4ccb8; }
 .btn.button-lg { padding: var(--s-75) var(--s-200); }
 .btn.button-lg svg { width: 24px; height: 24px; }
+/* Phones: the long call-to-action may wrap instead of pushing the page sideways */
+@media (max-width: 599px) {
+  .btn.button-lg { white-space: normal; max-width: 100%; font-size: 16px; line-height: 22px; padding: var(--s-100) var(--s-200); text-align: left; }
+}
 
 .text-link {
   color: var(--blue-ink); text-decoration: underline; text-decoration-thickness: 1px;
@@ -214,6 +218,12 @@ a { color: inherit; }
 .menu-open .menu-toggle span:nth-child(2) { opacity: 0; transform: scaleX(0.2); }
 .menu-open .menu-toggle span:nth-child(3) { transform: rotate(-45deg); }
 .nav-cta-mobile { display: inline-flex; }
+/* Header button: full label where there is room, short one on phones */
+.nav-cta-mobile .label-short { display: none; }
+@media (max-width: 599px) {
+  .nav-cta-mobile .label-long { display: none; }
+  .nav-cta-mobile .label-short { display: inline; }
+}
 @media (min-width: 900px) {
   .nav-links { display: flex; }
   .menu-toggle { display: none; }
@@ -693,3 +703,4 @@ a { color: inherit; }
   .tagline .w { color: var(--ink); transition: none; }
   .tagline .w.accent { color: var(--orange-ink); }
 }
+.nowrap { white-space: nowrap; }
