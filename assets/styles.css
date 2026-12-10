@@ -51,6 +51,7 @@
   --blue-ink: #245d84;
   --orange: #ee8a20;      /* fork orange */
   --orange-ink: #a85808;  /* orange dark enough for text on cream */
+  --orange-display: #c26a12; /* brighter orange for large headline text (3.7:1 on cream, passes WCAG large text) */
   --focus: #2e73a0;
   --gold: #a88230;        /* the book's pullquote gold */
 
@@ -299,7 +300,7 @@ a { color: inherit; }
   -webkit-text-fill-color: transparent; color: var(--ink);
 }
 /* The answer beat: solid dark orange, outside the gradient */
-.hero h1 .h1-accent { color: var(--orange-ink); -webkit-text-fill-color: var(--orange-ink); }
+.hero h1 .h1-accent { color: var(--orange-display); -webkit-text-fill-color: var(--orange-display); }
 .hero-sub { max-width: 680px; margin-top: var(--s-300); }
 /* Forced break only where the line is long enough to hold it; phones wrap naturally. */
 .br-wide { display: none; }
