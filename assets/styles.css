@@ -364,6 +364,13 @@ a { color: inherit; }
   .sticker .sticker-top { font-size: 12px; line-height: 16px; letter-spacing: 0; }
   .sticker .sticker-year { font-size: 20px; line-height: 28px; }
 }
+/* Phones: the cover is only 180px wide, so keep the sticker small and tucked into the corner, clear of the orange arrow */
+@media (max-width: 599px) {
+  .sticker { width: 52px; height: 52px; bottom: 12%; right: -4%; box-shadow: 0 0 0 3px #faf8f1, 0 6px 16px rgba(11, 35, 64, 0.22); }
+  .sticker::before { inset: 2px; }
+  .sticker .sticker-top { font-size: 8px; line-height: 10px; }
+  .sticker .sticker-year { font-size: 14px; line-height: 18px; }
+}
 
 /* ---------- Tagline reveal (B11) ---------- */
 .tagline { padding: var(--s-900) 0; }
