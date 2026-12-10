@@ -52,9 +52,12 @@ Still open:
 ## Deploy (GitHub Pages)
 
 Repo: https://github.com/mike-dono-0815/bookhomepage (public). Every push to
-`main` goes live within about a minute:
+`main` goes live within about a minute. If you changed `assets/styles.css` or
+`assets/main.js`, first run `python tools/bump_assets.py`: it stamps the links
+with a new `?v=` so visitors never get the new page with an old cached stylesheet.
 
 ```
+python tools/bump_assets.py
 git add -A
 git commit -m "Describe the change"
 git push
