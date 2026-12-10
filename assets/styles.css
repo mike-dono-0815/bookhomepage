@@ -190,7 +190,7 @@ a { color: inherit; }
   width: 100%; max-width: max-content;
 }
 .brand { display: flex; align-items: center; gap: var(--s-75); text-decoration: none; }
-.brand svg { width: 24px; height: 24px; }
+.brand svg { width: 24px; height: 24px; flex-shrink: 0; }
 .nav-links { display: none; gap: var(--s-50); }
 .nav-links a {
   padding: var(--s-75) var(--s-100); border-radius: var(--r-full);
@@ -223,7 +223,24 @@ a { color: inherit; }
   .nav-actions { display: flex; align-items: center; gap: var(--s-50); }
 }
 .brand-name { white-space: nowrap; }
-@media (max-width: 439px) { .brand-name { display: none; } }
+/* Small phones: keep the name visible and tighten the pill so it fits beside Subscribe */
+@media (max-width: 439px) {
+  .nav { padding-left: var(--s-100); gap: var(--s-50); }
+  .brand { gap: 6px; }
+  .brand svg { width: 22px; height: 22px; }
+  .brand-name { font-size: 15px; letter-spacing: -0.01em; }
+  .nav .btn { padding: var(--s-75) 10px; }
+  .nav-actions { gap: 0; }
+  .menu-toggle { width: 36px; }
+}
+@media (max-width: 389px) {
+  .brand-name { font-size: 14px; letter-spacing: -0.015em; }
+  .nav .btn { padding: 6px var(--s-75); }
+  .menu-toggle { width: 32px; }
+}
+@media (max-width: 349px) {
+  .brand svg { display: none; }
+}
 
 .mobile-menu {
   position: fixed; inset: 0; z-index: 40;
@@ -275,7 +292,7 @@ a { color: inherit; }
 .br-wide { display: none; }
 @media (min-width: 768px) { .br-wide { display: inline; } }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-200) var(--s-300); margin-top: var(--s-500); }
-.hero-proof { display: flex; align-items: center; gap: var(--s-100); margin-top: var(--s-500); padding-top: var(--s-300); border-top: 1px solid var(--line); max-width: 680px; }
+.hero-proof { display: flex; align-items: center; gap: var(--s-100); margin-top: var(--s-500); max-width: 680px; }
 .hero-proof .avatar { width: 40px; height: 40px; border-radius: var(--r-full); background: var(--ink); color: #fff; display: grid; place-items: center; flex: none; overflow: hidden; }
 .hero-proof .avatar img { width: 100%; height: 100%; object-fit: cover; }
 
@@ -295,6 +312,16 @@ a { color: inherit; }
 .cover-stage:hover .cover { transform: perspective(1600px) rotateY(-3deg) rotateX(1deg) translateY(-4px); }
 @media (min-width: 960px) { .cover { width: 100%; } }
 @media (max-width: 959px) { .cover { width: 220px; transform: none; } }
+/* Phones and tablets: lift the cover up to sit right under the headline, so the book is visible without scrolling */
+@media (max-width: 959px) {
+  .hero-grid { gap: 0; }
+  .hero-copy { display: contents; }
+  .hero-copy > * { order: 4; }
+  .hero-copy > .eyebrow { order: 1; justify-self: start; }
+  .hero-copy > h1 { order: 2; }
+  .cover-stage { order: 3; margin: var(--s-400) 0 var(--s-200); }
+}
+@media (max-width: 599px) { .cover { width: 180px; } }
 
 /* Release sticker on the cover */
 .sticker {
