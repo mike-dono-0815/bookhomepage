@@ -279,6 +279,7 @@ a { color: inherit; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-full);
   margin-bottom: var(--s-300);
 }
+@media (max-width: 349px) { .eyebrow { font-size: 13px; gap: 6px; padding-right: var(--s-75); } }
 .eyebrow .pill { background: var(--orange); color: var(--ink); border-radius: var(--r-full); padding: var(--s-25) var(--s-75); }
 .hero h1 {
   max-width: 680px;
@@ -287,6 +288,8 @@ a { color: inherit; }
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: var(--ink);
 }
+/* The answer beat: solid dark orange, outside the gradient */
+.hero h1 .h1-accent { color: var(--orange-ink); -webkit-text-fill-color: var(--orange-ink); }
 .hero-sub { max-width: 680px; margin-top: var(--s-300); }
 /* Forced break only where the line is long enough to hold it; phones wrap naturally. */
 .br-wide { display: none; }
