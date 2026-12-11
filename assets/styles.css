@@ -294,12 +294,14 @@ a { color: inherit; }
 .eyebrow .pill { background: var(--orange); color: var(--ink); border-radius: var(--r-full); padding: var(--s-25) var(--s-75); }
 .hero h1 {
   max-width: 680px;
+  line-height: 68px; /* 1.0 made the two lines touch; give the break room to breathe */
   padding-bottom: var(--s-75); /* keeps descenders inside the clipped gradient */
   background: linear-gradient(90deg, #0b2340 0%, #4a6584 100%);
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: var(--ink);
 }
 /* The answer beat: solid dark orange, outside the gradient */
+@media (max-width: 767px) { .hero h1 { line-height: 44px; } }
 .hero h1 .h1-accent { color: var(--orange-display); -webkit-text-fill-color: var(--orange-display); }
 .hero-sub { max-width: 680px; margin-top: var(--s-300); }
 /* Forced break only where the line is long enough to hold it; phones wrap naturally. */
