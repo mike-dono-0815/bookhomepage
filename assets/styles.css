@@ -580,7 +580,8 @@ a { color: inherit; }
 .checks { display: grid; gap: var(--s-200); margin-top: var(--s-400); }
 .checks li { display: flex; gap: var(--s-100); align-items: flex-start; color: #e7ecf2; }
 .checks svg { width: 24px; height: 24px; flex: none; color: var(--orange); }
-.checks .soon { display: inline-block; margin-right: var(--s-50); padding: 0 var(--s-75); border-radius: var(--r-full); background: var(--orange); color: var(--ink); vertical-align: 2px; }
+/* Inline (not inline-block) so the pill's padding never makes its line taller than the next */
+.checks .soon { display: inline; margin-right: var(--s-50); padding: 2px var(--s-75); border-radius: var(--r-full); background: var(--orange); color: var(--ink); position: relative; top: -1px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .signup-form {
   background: var(--surface); border-radius: var(--r-2xl); padding: var(--s-75);
   color: var(--ink);
