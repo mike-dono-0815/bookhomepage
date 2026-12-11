@@ -70,7 +70,7 @@ Based on the elayadesign landing-page-design skill
    two-page position as the book opens. "Read larger" opens a zoom view. A plain
    text version sits collapsed underneath for screen readers and search engines.
 8. **Signup**: dark panel with the Substack embed, led by the newsletter: "One
-   leadership fork, every two weeks". Benefits: the biweekly fork and its
+   leadership story, every two weeks", in first person. Benefits: the biweekly story and its
    mechanism, Chapter 1 as the welcome gift, all 11 Chapter 1 mechanisms, first to hear the
    release date, and a "Coming soon" team check that ranks the mechanisms to
    start with.
